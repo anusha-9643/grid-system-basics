@@ -1,0 +1,23 @@
+.grid-container{
+    display: grid;
+    grid-template-columns : 1fr 2fr 1fr;
+    grid-template-rows : 80px 150px;
+    gap: 18px;
+    width : 500px;
+    margin : 32px auto;
+    border : 2px solid #323232;
+    background : #eaf5ff;
+    padding : 20px;
+
+}
+
+.grid-item{
+    display:  flex;
+    align-items: center;
+    justify-content: center;
+    border : 1px solid #326da8;
+    background : #85c1e9;
+    font-weight: bold;
+    font-size: 1.1em;
+    border-radius: 5px;
+}
